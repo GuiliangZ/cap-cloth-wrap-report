@@ -1,0 +1,7 @@
+﻿id,clock,version,action_seconds,corner_evidence,fold_attempts,advance_cm,verified_full_task,result,empty_home,stop_confirmed
+V01,17:57:51,1.1.6,80.09,3,6,,False,路线不可达,True,False
+V02,18:00:03,1.1.6,66.93,4,4,18.2,False,腕部画面变化,True,False
+V03,18:01:38,1.1.6,53.78,4,4,26.4,False,腕部画面变化,True,False
+V04,18:03:07,1.1.6,31.98,0,0,,False,路线不可达,True,False
+V05,18:03:58,1.1.6,78.56,4,4,,False,腕部画面变化,True,False
+V06,18:05:43,1.1.6,39.7,4,4,0.0,False,包形复查,True,False
